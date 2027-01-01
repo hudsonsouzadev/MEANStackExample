@@ -1,4 +1,4 @@
-# MEANStackExample
+# MEAN Stack Example
 
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" width="50" height="50" />
